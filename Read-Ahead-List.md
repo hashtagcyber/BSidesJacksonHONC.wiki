@@ -1,0 +1,22 @@
+## Read Ahead List:
+If you're new to infosec, THAT'S OK! There should be something for everyone during this workshop. The first 10 minutes will be a warm up/refresher for some, but maybe not all. The links below should give you a place to start, and I'll answer as many questions as I can throughout the workshop.
+
+**If you're new to virtualization**
+* Link1 -Getting Started with VMWare Player
+* Link2 -Virtualized Infosec Labs
+
+**If you've never heard of SecurityOnion Before**
+* Link1 - What's an IDS
+* Link2 - What's in Security Onion
+
+**If you're not familiar with Snort**
+* Link1 - What is Snort
+* Link2 - Writing Snort Rules
+
+**If you're not familiar with Bro**
+* Link1 - What is Bro
+* Link2 - Bro and ELSA
+
+**If you're not comfortable in wireshark** (We won't be using it, but wireshark has always helped me visualize TCP/IP better)
+* Link1 TCP/IP/UDP
+* Link2 Wireshark
