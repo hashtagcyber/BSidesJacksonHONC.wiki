@@ -2,8 +2,8 @@
 If you're new to infosec, THAT'S OK! There should be something for everyone during this workshop. The first 10 minutes will be a warm up/refresher for some, but maybe not all. The links below should give you a place to start, and I'll answer as many questions as I can throughout the workshop.
 
 **If you're new to virtualization**
-* Link1 -Getting Started with VMWare Player
-* Link2 -Virtualized Infosec Labs
+* Download VMWare Player <http://www.vmware.com/products/player/playerpro-evaluation.html>
+* Installing an Operating System within VMWare <https://linuxacademy.com/blog/linux/newbie-guide-to-installing-linux-as-a-virtual-machine/>
 
 **If you've never heard of SecurityOnion Before**
 * Link1 - What's an IDS
