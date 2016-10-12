@@ -6,8 +6,7 @@ If you're new to infosec, THAT'S OK! There should be something for everyone duri
 * Installing an Operating System within VMWare <https://linuxacademy.com/blog/linux/newbie-guide-to-installing-linux-as-a-virtual-machine/>
 
 **If you've never heard of SecurityOnion Before**
-* Link1 - What's an IDS
-* Link2 - What's in Security Onion
+* What's in Security Onion - <https://github.com/Security-Onion-Solutions/security-onion/wiki/IntroductionToSecurityOnion>
 
 **If you're not familiar with Snort**
 * Link1 - What is Snort
