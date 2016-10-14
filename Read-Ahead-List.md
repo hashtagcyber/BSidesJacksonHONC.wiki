@@ -9,8 +9,8 @@ If you're new to infosec, THAT'S OK! There should be something for everyone duri
 * What's in Security Onion - <https://github.com/Security-Onion-Solutions/security-onion/wiki/IntroductionToSecurityOnion>
 
 **If you're not familiar with Snort**
-* Link1 - What is Snort
-* Link2 - Writing Snort Rules
+* What is Snort - <https://www.snort.org/faq>
+* Video I found about Snort <https://www.youtube.com/watch?v=cQeeko9J_Yw&list=PLp3BtwVfw5lSI4nukHEUZTXxDotw2OPrC>
 
 **If you're not familiar with Bro**
 * Link1 - What is Bro
