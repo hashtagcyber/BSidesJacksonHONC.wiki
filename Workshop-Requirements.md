@@ -7,3 +7,11 @@ HONC Workshop Requirements:
 * Week1.pcap (Clean Traffic)
 * Week2.pcap (Dirty Traffic)  
 ** Password for Week2.pcap.zip  will be given out during workshop, and posted here after BSides 
+  
+  
+In Your Brain:
+ When everyone is doing their analysis, we can revisit anything that you need, I love to talk! But, it will be easier to follow along if you're at-least conceptually familiar with:  
+* What the difference between a router and a switch is
+* What's a port, a protocol, and a subnet
+* Knowledge of how to run your chosen virtualization software
+
