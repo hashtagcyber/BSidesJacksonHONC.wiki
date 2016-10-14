@@ -18,5 +18,5 @@ Currently Under Development (Working on this while software is installing)
 
 
 ## I just realized... It's the internet, and it's forever, and you may not know what event I'm talking about...
-# BSides Jackson 2016 on 12 NOV 2016 in Jackson, MS. 
+# BSidesJackson on 12 NOV 2016 in Jackson, MS. 
 <http://www.securitybsides.com/w/page/107983625/BSidesJackson%202016>
