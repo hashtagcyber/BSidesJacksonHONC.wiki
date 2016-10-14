@@ -1,6 +1,5 @@
 # Welcome to the BSidesJacksonHONC wiki!
 
-Currently Under Development (Working on this while software is installing)
 
 ## What you SHOULD find in the Wiki
 * Workshop Overview <https://github.com/hashtagcyber/BSidesJacksonHONC/wiki/Workshop-Overview>
