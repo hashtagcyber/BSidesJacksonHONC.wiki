@@ -13,9 +13,9 @@ If you're new to infosec, THAT'S OK! There should be something for everyone duri
 * Video I found about Snort <https://www.youtube.com/watch?v=cQeeko9J_Yw&list=PLp3BtwVfw5lSI4nukHEUZTXxDotw2OPrC>
 
 **If you're not familiar with Bro**
-* Link1 - What is Bro
-* Link2 - Bro and ELSA
+* Richard Bejtlich doing a way better job than I will introducing Bro <https://www.youtube.com/watch?v=5qF0HtqKFns>
+* Video on parsing Bro Logs - <https://www.youtube.com/watch?v=vzlr-xCRqm4>
 
 **If you're not comfortable in wireshark** (We won't be using it, but wireshark has always helped me visualize TCP/IP better)
-* Link1 TCP/IP/UDP
-* Link2 Wireshark
+* Video with wireshark BASICS <https://www.youtube.com/watch?v=NHLTa29iovU>
+* Video walking through wireshark and a TCP Handshake <https://www.youtube.com/watch?v=HGcbhCVZ8MU>
