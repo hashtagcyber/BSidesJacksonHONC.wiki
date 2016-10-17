@@ -1,3 +1,9 @@
+If you haven't registered for BSidesJackson yet... click the link below:
+<http://www.securitybsides.com/w/page/107983625/BSidesJackson%202016#Registration>
+
+***
+
+
 This workshop will give attendees the opportunity to utilize open source tools(Bro/Snort/Sguil/ELSA) to build a network baseline based on traffic generated on a "live" network. Provided PCAPs will be analyzed by attendees during the workshop and used to identify possible malicious traffic outside of the baseline.
 
 Discussion will be focused on \:
