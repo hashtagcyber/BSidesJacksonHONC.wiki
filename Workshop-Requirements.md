@@ -3,10 +3,10 @@ HONC Workshop Requirements:
 * Laptop with 120mins of battery (Hopefully we can find enough outlets for everyone to charge)
 * Virtualization Software (I'll be using VMWare Workstation, but VMWare Player, Hyper-V, or VirtualBox will all work)
 * SecurityOnion VM (Preferably already configured with SNORT, Bro, Sguil, ELSA)  
-** Planning on putting up a "What to Click for SecurityOnion Setup" on here, but I THINK the "Evaluation Mode" will work
-* Week1.pcap (Clean Traffic)
-* Week2.pcap (Dirty Traffic)  
-** Password for Week2.pcap.zip  will be given out during workshop, and posted here after BSides 
+** Evaluation mode will work just fine!
+* Download the PCAPs from here... They're password protected for now, just check the hash.
+https://drive.google.com/drive/folders/0B_8RqvG_RP63Wjh4ZVVPQ3I3YjA?usp=sharing
+
   
   
 In Your Brain:
