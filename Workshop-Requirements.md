@@ -4,7 +4,7 @@ HONC Workshop Requirements:
 * Virtualization Software (I'll be using VMWare Workstation, but VMWare Player, Hyper-V, or VirtualBox will all work)
 * SecurityOnion VM (Preferably already configured with SNORT, Bro, Sguil, ELSA)  
 ** Evaluation mode will work just fine!
-* Download the PCAPs from here... They're password protected for now, just check the hash.
+* Download the PCAPs from here... Malicious traffic is password protected for now, just check the hash. Baseline should extract and be replayable though.
 https://drive.google.com/drive/folders/0B_8RqvG_RP63Wjh4ZVVPQ3I3YjA?usp=sharing
 
   
